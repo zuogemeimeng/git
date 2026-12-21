@@ -8,18 +8,20 @@
 | --- | --- |
 | `1-template` | 原始 Skill 代码（exam-paper-review，含 SKILL.md、references、assets、scripts） |
 | `2-front` | 前端页面：login.html、home.html、css、js |
-| `3-back` | 后端：Python 标准库，server.py / user_store.py / yanzhengma.py / demo_store.py |
+| `3-back` | 后端：Python 标准库，server.py / user_store.py / yanzhengma.py / demo_store.py / upload_store.py |
 | `4-start` | 启动器：知衡阅卷.exe（双击启动并打开浏览器）+ 启动器源码 + 使用说明.txt |
-| `5-data` | 内置演示数据 demo_data.json（《离散数学》期中卷 15 题，67/100） |
+| `5-data` | 内置样例数据 sample_data.json（《离散数学》期中卷 15 题，67/100），不自动加载，由管理员在网页上手动导入 |
 
 ## 快速开始
 
 1. 解压或克隆本仓库，进入 `4-start`，双击 `知衡阅卷.exe`。
 2. 浏览器自动打开 `http://127.0.0.1:8765/login.html`；没有自动打开就手动输入。
 3. 管理员账号 `zuogemeimeng` 和 `15723209543`，密码都是 `123456`（固定，不能修改，也不能被注册）；普通用户在登录页自行注册。
-4. 登录后：左侧选模块 → 中间选操作 → 右侧逐步演示 → 底部「下载报告」。
+4. 登录后：左侧选模块 → 中间选操作 → 右侧看结果 → 底部「下载报告」。
+5. 管理员在「用户信息管理 → 导入样例数据」里点「导入内置样例」，各模块才有结果可看。
+6. 「材料清点 → 上传资料」可以传真实的试卷/答卷文件（jpg/png/pdf/docx/pptx/txt/md/zip，单个 8MB 以内）。
 
-用户数据保存在桌面 `data/users.json`（首次启动自动创建）。
+用户数据保存在桌面 `data/users.json`，上传的文件在桌面 `data/uploads`（首次启动自动创建）。
 
 ## 八大模块
 
@@ -27,5 +29,5 @@
 
 ## 说明
 
-- 演示数据为内置样例，仅供功能演示，不是真实学生答卷。
+- 样例数据为内置样例，仅供功能演示，不是真实学生答卷。
 - `1-template` 内的材料遵循其自带的 LICENSE.md。
