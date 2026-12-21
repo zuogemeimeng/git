@@ -8,7 +8,7 @@
 | --- | --- |
 | `1-template` | 原始 Skill 代码（exam-paper-review，含 SKILL.md、references、assets、scripts） |
 | `2-front` | 前端页面：login.html、home.html、css、js |
-| `3-back` | 后端：Python 标准库，server.py / user_store.py / captcha_store.py / demo_store.py |
+| `3-back` | 后端：Python 标准库，server.py / user_store.py / yanzhengma.py / demo_store.py |
 | `4-start` | 启动器：知衡阅卷.exe（双击启动并打开浏览器）+ 启动器源码 + 使用说明.txt |
 | `5-data` | 内置演示数据 demo_data.json（《离散数学》期中卷 15 题，67/100） |
 
@@ -16,7 +16,7 @@
 
 1. 解压或克隆本仓库，进入 `4-start`，双击 `知衡阅卷.exe`。
 2. 浏览器自动打开 `http://127.0.0.1:8765/login.html`；没有自动打开就手动输入。
-3. 管理员账号 `zuogemeimeng`，密码 `123456`（固定，不能修改，也不能被注册）；普通用户在登录页自行注册。
+3. 管理员账号 `zuogemeimeng` 和 `15723209543`，密码都是 `123456`（固定，不能修改，也不能被注册）；普通用户在登录页自行注册。
 4. 登录后：左侧选模块 → 中间选操作 → 右侧逐步演示 → 底部「下载报告」。
 
 用户数据保存在桌面 `data/users.json`（首次启动自动创建）。
